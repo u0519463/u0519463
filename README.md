@@ -12,58 +12,42 @@ organizations on Lean and Agile Journey.
 
 Currently  I am Business analytics graduate student focused on machine learning, predictive modeling, and decision support.
 
+## Featured Projects
 
-Featured Projects
-
-1. Home Credit Default Risk
+### Home Credit Default Risk
 
 Built a reproducible credit-risk modeling workflow using R, including data preparation, model comparison, XGBoost tuning, and a stakeholder-facing model card.
 
-Highlights
+**Key Highlights:**
+- Tuned XGBoost outperformed baseline models.
+- Achieved a Kaggle public AUC of **0.76421**.
+- Incorporated SHAP explainability and fairness checks.
+- Developed a model card to communicate results to non-technical stakeholders.
 
-Tuned XGBoost outperformed baseline models
+---
 
-Kaggle public AUC: 0.76421
+### PBS Utah | Group Donor Analytics Project
 
-Included SHAP explainability and fairness checks
+Collaborated on an end-to-end analytics project for PBS Utah focused on understanding donor behavior, improving fundraising effectiveness, and supporting data-driven outreach strategies. Applied R-based exploratory data analysis and predictive modeling to develop actionable business recommendations.
 
-Documented the final model in a model card for non-technical stakeholders
+**Key Highlights:**
+- Analyzed donor retention, acquisition, and historical giving patterns.
+- Identified previous donation behavior as a key predictor of future giving.
+- Evaluated predictive modeling approaches to support targeted donor outreach.
+- Developed recommendations to improve donor engagement and fundraising effectiveness.
+- Delivered reproducible analysis notebooks, reports, and sponsor-facing documentation.
 
-2. PBS Utah – Group Donor Analytics Project
+**Repository:** [PBS Utah Group Project](https://github.com/u0519463/Group-PBS-Project)
 
-Collaborated on an end-to-end analytics project for PBS Utah to understand donor behavior, improve fundraising strategies, and support data-driven donor engagement decisions. Used R for exploratory data analysis, predictive modeling, and business recommendations.
+---
 
-Highlights
+### PBS Utah | Individual Donor Analytics Project
 
-Analyzed donor giving patterns, retention, and acquisition trends
+Conducted an independent analysis of PBS Utah fundraising data to examine donor behavior, evaluate giving patterns, and identify opportunities to improve fundraising decisions. Demonstrated analytical problem-solving through data preparation, exploratory analysis, and interpretation of results using R.
 
-Identified previous donation behavior as a key predictor of future giving
-
-Evaluated predictive modeling approaches to support targeted donor outreach
-
-Translated analytical findings into actionable fundraising recommendations
-
-Produced EDA and modeling reports and sponsor-facing deliverables
-
-Repository: PBS Utah Group Project
-
-3. PBS Utah – Individual Donor Analytics Project
-
-Conducted an independent analysis of PBS Utah fundraising data, applying statistical and analytical techniques to investigate donor behavior and identify opportunities for improving fundraising decisions.
-
-Highlights
-
-Performed data cleaning, exploration, and visualization using R
-
-Examined relationships between donor characteristics, giving history, and donation behavior
-
-Applied analytical techniques to evaluate fundraising patterns
-
-Developed data-driven insights to support donor retention and engagement
-
-Documented the analytical workflow for reproducibility and future use
-
-Focus: Demonstrating independent analytical problem-solving, data interpretation, and communication of business insights.
-
-## Skills
-R, Python, XGBoost, caret, feature engineering, model evaluation, SHAP, GitHub
+**Key Highlights:**
+- Cleaned, explored, and visualized fundraising data using R.
+- Investigated relationships between donor characteristics, giving history, and donation behavior.
+- Applied statistical and analytical techniques to identify meaningful fundraising trends.
+- Developed data-driven insights to support donor retention and engagement.
+- Documented the analysis in a reproducible workflow for future reference.
